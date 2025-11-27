@@ -9,7 +9,7 @@
     "reset:db": "node tools/reset-db.js"
   },
   "dependencies": {
-    "better-sqlite3": "^9.4.0",
+    "better-sqlite3": "^12.4.6",
     "express": "^4.19.2",
     "morgan": "^1.10.0"
   }
